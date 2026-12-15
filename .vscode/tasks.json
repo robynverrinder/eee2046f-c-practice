@@ -1,0 +1,17 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build this file (gcc, C99)",
+            "type": "process",
+            "command": "gcc",
+            "args": [
+                "-std=c99", "-Wall", "-Wextra", "-g",
+                "${file}",
+                "-o", "${fileDirname}/${fileBasenameNoExtension}"
+            ],
+            "problemMatcher": ["$gcc"],
+            "group": { "kind": "build", "isDefault": true }
+        }
+    ]
+}
