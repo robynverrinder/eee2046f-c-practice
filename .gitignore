@@ -1,0 +1,14 @@
+# Compiled programs
+*.exe
+*.o
+*.out
+*.dSYM/
+tut06/*
+!tut06/*.c
+!tut06/*.h
+!tut06/README.md
+tut07/*
+!tut07/*.c
+!tut07/*.h
+!tut07/README.md
+.DS_Store
